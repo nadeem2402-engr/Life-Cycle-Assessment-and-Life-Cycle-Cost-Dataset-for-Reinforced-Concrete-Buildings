@@ -1,0 +1,2 @@
+# Life-Cycle-Assessment-and-Life-Cycle-Cost-Dataset-for-Reinforced-Concrete-Buildings
+AI-based framework for life cycle assessment (LCA), life cycle cost assessment (LCCA), and sustainable design optimization of reinforced concrete buildings using machine learning, explainable AI, and fuzzy inference systems. Includes datasets and computational tools for assessing carbon emissions, embodied energy, and life cycle costs.
